@@ -1,10 +1,10 @@
 Source: railwayapp
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://railway.com/
 Package: railwayapp
-Version: railway_VERSION-BUILD_VERSION~griffo
+Version: railway_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Description: Railway CLI, deploy and manage Railway projects
  The Railway CLI lets you manage Railway (railway.com) projects from the

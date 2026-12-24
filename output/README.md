@@ -2,6 +2,8 @@
 
 # Railway CLI
 
+> Fork of [dariogriffo/railway-debian](https://github.com/dariogriffo/railway-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Deploy and manage your Railway projects from the terminal.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/railwayapp/cli?display_name=tag&color=%23a6a)
